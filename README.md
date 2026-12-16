@@ -6,9 +6,7 @@ A production-style **Retrieval-Augmented Generation (RAG)** application that ing
 
 ---
 
-## Project Demo
 
-[▶ Watch the demo](https://youtu.be/VZ_NKIzeFlc)
 
 ---
 
